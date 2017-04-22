@@ -12,5 +12,7 @@ defaults write com.apple.Safari com.apple.Safari.ContentPageGroupIdentifier.WebK
 ```
 and restart Safari.
 
+To re-enable (why?), replace `false` with `true`.
+
 ## Other browsers
 Check out [gorhill's wiki](https://github.com/gorhill/uBlock/wiki/Disable-hyperlink-auditing-beacon) for more information.
