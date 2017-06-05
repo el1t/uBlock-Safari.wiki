@@ -6,7 +6,7 @@ Apart from the fact that its sole purpose is to notify trackers when you visit a
 
 ## How do I disable it?
 ### Safari
-As per a [hidden WebKit setting](https://opensource.apple.com/source/WebKit2/WebKit2-7536.30.1/UIProcess/API/gtk/WebKitSettings.cpp.auto.html), run these two lines in your terminal:
+As per a [hidden WebKit setting](https://opensource.apple.com/source/WebKit2/WebKit2-7536.30.1/UIProcess/API/gtk/WebKitSettings.cpp.auto.html), run this in your terminal:
 ```sh
 defaults write com.apple.Safari com.apple.Safari.ContentPageGroupIdentifier.WebKit2HyperlinkAuditingEnabled -bool false
 ```
