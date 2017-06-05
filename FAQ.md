@@ -1,3 +1,7 @@
+## Why do I have to re-enable/re-install the extension every time I restart Safari?
+
+Make sure you are using the latest *signed* `uBlock0.safariextz` from [here](https://github.com/el1t/uBlock-Safari/releases/latest) (all releases here are signed). Unsigned/self-signed builds will not persist across restarts, as an Apple Developer Certificate is required. All releases listed here have been signed with one.
+
 ## Will there be support for the Content Blocker API?
 
 Unlikely. [JS Blocker](http://jsblocker.toggleable.com) on the topic:
