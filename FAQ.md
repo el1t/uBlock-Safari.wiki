@@ -2,6 +2,15 @@
 
 Make sure you are using the latest *signed* `uBlock0.safariextz` from [here](https://github.com/el1t/uBlock-Safari/releases/latest) (all releases here are signed). Unsigned/self-signed builds will not persist across restarts, as an Apple Developer Certificate is required. All releases listed here have been signed with one.
 
+## Clicking *Trust* doesn't do anything when installing extension
+If clicking *Trust* [does not work](https://github.com/el1t/uBlock-Safari/issues/6), you may [need to use keyboard controls](https://discussions.agilebits.com/discussion/57442/safari-extensions-dont-install-but-no-error-message):
+
+> 1. Launch **System Preferences** and open the **Keyboard** pane.
+> 1. Switch to the **Shortcuts** tab.
+> 1. Toggle **All Controls** to selected.
+> 1. Re-attempt to install the extension and use the `Tab` key on the keyboard to highlight **Trust**.
+> 1. Press the `Space bar` key to press the **Trust** button once selected.
+
 ## Will there be support for the Content Blocker API?
 
 Unlikely. [JS Blocker](http://jsblocker.toggleable.com) on the topic:
