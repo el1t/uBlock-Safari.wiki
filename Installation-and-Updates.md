@@ -40,4 +40,7 @@ Shortly after a release is available for download, you can easily update to it m
 - Select the Extensions tab
 - Select Updates (see screenshot below)
 - Click update
+
+Alternatively, you can perform a [manual installation](#manual-installation) of the newer version.
+
 [[https://user-images.githubusercontent.com/5885378/31588279-8ea292fc-b1bd-11e7-802e-293619464b80.png|alt=Extension Updates Screenshot]]
